@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portofolio Airani Gustini</title>
+
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family: Arial, sans-serif;
+    }
+
+    body{
+      background:#fff0f5;
+      color:#444;
+      scroll-behavior:smooth;
+    }
+
+    header{
+      background:#ffb6c1;
+      padding:20px;
+      position:sticky;
+      top:0;
+      z-index:1000;
+      box-shadow:0 2px 5px rgba(0,0,0,0.1);
+    }
+
+    nav{
+      display:flex;
+      justify-content:center;
+      gap:20px;
+    }
+
+    nav a{
+      text-decoration:none;
+      color:white;
+      font-weight:bold;
+      transition:0.3s;
+    }
+
+    nav a:hover{
+      color:#ffe4ec;
+    }
+
+    section{
+      padding:70px 10%;
+    }
+
+    h2{
+      text-align:center;
+      margin-bottom:30px;
+      color:#ff69b4;
+      font-size:32px;
+    }
+
+    /* HOME */
+    .home{
+      display:flex;
+      flex-direction:column;
+      align-items:center;
+      justify-content:center;
+      text-align:center;
+      min-height:100vh;
+    }
+
+    .home img{
+      width:180px;
+      height:180px;
+      border-radius:50%;
+      border:6px solid #ffb6c1;
+      object-fit:cover;
+      margin-bottom:20px;
+      box-shadow:0 4px 10px rgba(0,0,0,0.2);
+    }
+
+    .home h1{
+      font-size:45px;
+      color:#ff69b4;
+    }
+
+    .home p{
+      margin-top:10px;
+      font-size:20px;
+      color:#777;
+    }
+
+    /* CARD */
+    .card{
+      background:white;
+      padding:30px;
+      border-radius:20px;
+      box-shadow:0 5px 15px rgba(0,0,0,0.1);
+    }
+
+    /* BIODATA */
+    .biodata table{
+      width:100%;
+      border-collapse:collapse;
+    }
+
+    .biodata td{
+      padding:15px;
+      border-bottom:1px solid #ffd6e7;
+      font-size:18px;
+    }
+
+    /* SKILL */
+    .skill{
+      margin-bottom:25px;
+    }
+
+    .skill p{
+      margin-bottom:8px;
+      font-weight:bold;
+    }
+
+    .progress{
+      width:100%;
+      background:#ffd6e7;
+      border-radius:20px;
+      overflow:hidden;
+    }
+
+    .progress-bar{
+      height:20px;
+      background:#ff69b4;
+      text-align:center;
+      color:white;
+      line-height:20px;
+      font-size:12px;
+    }
+
+    /* PORTOFOLIO */
+    .gallery{
+      display:grid;
+      grid-template-columns:repeat(auto-fit, minmax(220px,1fr));
+      gap:20px;
+    }
+
+    .gallery-item{
+      background:white;
+      border-radius:15px;
+      overflow:hidden;
+      box-shadow:0 5px 10px rgba(0,0,0,0.1);
+      transition:0.3s;
+    }
+
+    .gallery-item:hover{
+      transform:translateY(-5px);
+    }
+
+    .gallery-item img{
+      width:100%;
+      height:180px;
+      object-fit:cover;
+    }
+
+    .gallery-item h3{
+      padding:15px;
+      text-align:center;
+      color:#ff69b4;
+    }
+
+    /* KONTAK */
+    .contact{
+      text-align:center;
+      font-size:20px;
+    }
+
+    .contact p{
+      margin:15px 0;
+    }
+
+    footer{
+      text-align:center;
+      padding:20px;
+      background:#ffb6c1;
+      color:white;
+      margin-top:40px;
+    }
+
+    @media(max-width:768px){
+      .home h1{
+        font-size:32px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- MENU -->
+  <header>
+    <nav>
+      <a href="#home">Home</a>
+      <a href="#biodata">Biodata</a>
+      <a href="#skill">Skill</a>
+      <a href="#portfolio">Portofolio</a>
+      <a href="#contact">Kontak</a>
+    </nav>
+  </header>
+
+  <!-- HOME -->
+  <section class="home" id="home">
+    <img src="profil aira.jpeg" alt="Foto Profil">
+    <h1>Airani Gustini</h1>
+    <p>"Never Give Up"</p>
+  </section>
+
+  <!-- BIODATA -->
+  <section id="biodata">
+    <h2>Biodata</h2>
+
+    <div class="card biodata">
+      <table>
+        <tr>
+          <td><b>Nama</b></td>
+          <td>Airani Gustini</td>
+        </tr>
+
+        <tr>
+          <td><b>Kelas</b></td>
+          <td>X TKJ A</td>
+        </tr>
+
+        <tr>
+          <td><b>Jurusan</b></td>
+          <td>Teknik Jaringan dan Komputer</td>
+        </tr>
+
+        <tr>
+          <td><b>Hobi</b></td>
+          <td>Memasak</td>
+        </tr>
+
+        <tr>
+          <td><b>Cita-cita</b></td>
+          <td>Kasir</td>
+        </tr>
+      </table>
+    </div>
+  </section>
+
+  <!-- SKILL -->
+  <section id="skill">
+    <h2>Skill</h2>
+
+    <div class="card">
+
+      <div class="skill">
+        <p>HTML</p>
+        <div class="progress">
+          <div class="progress-bar" style="width:85%;">85%</div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>Editing</p>
+        <div class="progress">
+          <div class="progress-bar" style="width:75%;">75%</div>
+        </div>
+      </div>
+
+      <div class="skill">
+        <p>Public Speaking</p>
+        <div class="progress">
+          <div class="progress-bar" style="width:70%;">70%</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- PORTOFOLIO -->
+  <section id="portfolio">
+    <h2>Portofolio</h2>
+
+    <div class="gallery">
+
+     
+
+      <div class="gallery-item">
+        <img src="kegiatan.jpeg" alt="">
+        <h3>Foto Kegiatan</h3>
+      </div>
+
+      <div class="gallery-item">
+        <img src="projek.jpeg" alt="">
+        <h3>Project Sekolah</h3>
+      </div>
+ <div class="gallery-item">
+        <img src="hasil tugas.jpeg" alt="">
+        <h3>hasil tugas</h3>
+      </div>
+
+    
+    
+
+    </div>
+  </section>
+
+  <!-- KONTAK -->
+  <section id="contact">
+    <h2>Kontak</h2>
+
+    <div class="card contact">
+      <p><b>Email:</b> airaa0448@gmail.com</p>
+      <p><b>Instagram:</b> @aiiirngstn</p>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Portofolio Airani Gustini
+  </footer>
+
+</body>
+</html>
